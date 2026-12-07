@@ -1,6 +1,6 @@
-- 🌱 Languages: Python, C#, HTML, CSS.
+- 🌱 Languages: Python, HTML, CSS.
   
-- 💞️ Always open to collaborate on an open source project.
+- 💞️ Enjoys collaboration on open-source projects.
   
 - 📫 Message me:  https://www.linkedin.com/in/darrellajenkins
   

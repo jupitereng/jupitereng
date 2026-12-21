@@ -1,11 +1,9 @@
 - 🌱 Languages: Python, HTML, CSS.
   
-- 💞️ Enjoys collaboration on open-source projects.
+- 💞️ I'm passionate about Python, interested in backend development, OOP, software architecture, real world applications, and automation.  I enjoy writing clean, efficient code and solving challenging problems.  I’d love to contribute to open-source projects and support the Python community.
   
 - 📫 Message me:  https://www.linkedin.com/in/darrellajenkins
   
-- 😃 <span style="font-size: 14px; color: teal; front-weight: bold;">I’m interested in helping the Python Community thrive.
-
 - ⚡ Fun fact: I was a contestant in a Wheel of Fortune episode (Season 35, Episode 19) in October 2017!
   
 <!---

@@ -1,6 +1,6 @@
 - 🌱 Languages: Python, HTML, CSS.
   
-- 💞️ I'm passionate about Python, interested in backend development, OOP, software architecture, real world applications, and automation.  I enjoy writing clean, efficient code and solving challenging problems.  I’d love to contribute to open-source projects and support the Python community.
+- 💞️ I'm passionate about Python, interested in backend development, OOP, software architecture, real world applications, and automation.  I enjoy writing clean, efficient code and solving challenging problems.  Interested       in contributing to open-source projects and supporting the Python community.
   
 - 💾 Working on desktop applications and new games that feel nostalgic.
   

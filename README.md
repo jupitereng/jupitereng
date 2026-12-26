@@ -2,7 +2,7 @@
   
 - 💞️ I'm passionate about Python, interested in backend development, OOP, software architecture, real world applications, and automation.  I enjoy writing clean, efficient code and solving challenging problems.  I’d love to contribute to open-source projects and support the Python community.
   
-- 📫 https://www.linkedin.com/in/darrellajenkins
+- 💾 Working on desktop applications and new games that feel nostalgic.
   
 - ⚡ Fun fact: I was a contestant in a Wheel of Fortune episode (Season 35, Episode 19) in October 2017!
   
